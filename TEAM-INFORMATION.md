@@ -25,7 +25,7 @@
 
 *Email id : 01fe23bci098@kletech.ac.in
 
-*Interest : Learning new skills, roaming around, etc
+*Interest : Learning new skills, group activities, etc
 
 *Special skill : Abacus
 
