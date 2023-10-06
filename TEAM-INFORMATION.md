@@ -9,8 +9,24 @@
 
 *Email id:uvikasbadiger@gmail.com
 
-*Instrest:play outer games,
+*Interest:play outer games,
 
 *Special skill:N/A
 
 *Github link:https://github.com/24vikas
+
+##*Student- 2*:
+
+*Image : https://avatars.githubusercontent.com/u/146434362?s=400&u=4d73e39638d090c004bb124753738ee209c5545f&v=4
+
+*Name : Goutam.B.Kotaravam
+
+*Address : #45, vijaylaxmi colony, shettar layout, lingaraj nagar, hubballi - 580031
+
+*Email id : 01fe23bci098@kletech.ac.in
+
+*Interest : Learning new skills, roaming around, etc
+
+*Special skill : Abacus
+
+*Github link : httpsgithub.com39goutam
