@@ -29,4 +29,4 @@
 
 *Special skill : Abacus
 
-*Github link : httpsgithub.com39goutam
+*Github link : https://github.com/39goutam
