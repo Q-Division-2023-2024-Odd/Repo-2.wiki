@@ -7,9 +7,9 @@
 
 *Address:#196,4th cross ,sahadev nagar,near R.N.Shetty factory,old hubli,hubli-580024
 
-*Email id:uvikasbadiger@gmail.com
+*Email id:01fe23vci094@kletech.ac.in
 
-*Interest:play outer games,
+*Interest:play outer games,group games,solving rubix cubes ,etc
 
 *Special skill:N/A
 
@@ -51,9 +51,9 @@
 
 *Image :  
 
-*Name : 
+*Name : Vani.Khandaki
 
-*Address :
+*Address :kerur , badami,bagalkot-587101
 
 *Email id : 01fe23bec285@kletech.ac.in
 
