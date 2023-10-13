@@ -1,4 +1,4 @@
-#*# Bio Data*# 
+##  _**Bio Data**_
 
 ##*Student-1*:
 *Image:https://avatars.githubusercontent.com/u/146422633?s=400&u=390f208689d096dab17b8189164da02adbdb0c53&v=4
@@ -9,11 +9,13 @@
 
 *Email id:01fe23vci094@kletech.ac.in
 
-*Interest:play outer games,group games,solving rubix cubes ,etc
+*Interest:play outer games,group games ,etc
 
-*Special skill:N/A
+*Special skill: solving rubix cubes,etc
 
 *Github link:https://github.com/24vikas
+
+*LinkedIn link:
 
 ##*Student- 2*:
 
@@ -31,13 +33,15 @@
 
 *Github link : https://github.com/39goutam
 
+*LinkedIn link:
+
 ##*Student- 3*:
 
 *Image : 
 
 *Name : Manjula.C.Nayak
 
-*Address : post devagiri yellapur,haveri - 58110
+*Address : post devagiri yellapur,Haveri - 581110
 
 *Email id : 01fe23bci097@kletech.ac.in
 
@@ -46,12 +50,14 @@
 *Special skill : nothing special
 
 *Github link :
+
+*LinkedIn link:
  
 ##*Student- 4*:
 
 *Image :  
 
-*Name : Vani.Khandaki
+*Name : Vani.S.Kakhandaki
 
 *Address :kerur , badami,bagalkot-587101
 
@@ -63,3 +69,22 @@
 
 *Github link : 
 
+*LinkedIn link:
+
+##*Student- 5*:
+
+*Image :  
+
+*Name : Shreya.L.Vasanad
+
+*Address : Professor colony, jamkhandi, bagalkot-587101
+
+*Email id : 01fe23bci099@kletech.ac.in
+
+*Interest : Learning new skills, group activities, etc
+
+*Special skill :   
+
+*Github link : 
+
+*LinkedIn link:
