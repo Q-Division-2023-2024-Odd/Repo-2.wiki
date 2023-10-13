@@ -30,3 +30,36 @@
 *Special skill : Abacus
 
 *Github link : https://github.com/39goutam
+
+##*Student- 3*:
+
+*Image : 
+
+*Name : Manjula.C.Nayak
+
+*Address : post devagiri yellapur,haveri - 58110
+
+*Email id : 01fe23bci097@kletech.ac.in
+
+*Interest : Learning new skills, group activities, etc
+
+*Special skill : nothing special
+
+*Github link :
+ 
+##*Student- 4*:
+
+*Image :  
+
+*Name : 
+
+*Address :
+
+*Email id : 01fe23bec285@kletech.ac.in
+
+*Interest : Learning new skills, group activities, etc
+
+*Special skill :
+
+*Github link : 
+
